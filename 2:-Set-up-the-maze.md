@@ -1,5 +1,17 @@
 Note: This example is also written in the code (approximately from line 407 to 534)
 
+
+###  
+Summary:|
+--------|
+[Set up the variable](#set-up-the-variable)|
+[Set up the exits](#set-up-the-exits)|
+[Set up the map types (coming soon)](#set-up-the-map-types)|
+
+   
+   
+   
+
 # Set up the variable
 The variable must be a global variable, it mean that the variable name must start with $ for example: "$Maze".  
 Then you declare your new maze variable like this:  
@@ -8,10 +20,16 @@ $Maze = Maze.new
 ```  
 (in this example, we use a variable called $Maze)
 
+   
 
+[Go to the top of the page](#)|
+--------|
 
+   
+   
+   
 
-# Set the exits
+# Set up the exits
 We are going to work with 4 exits (but you can setup more exits): "Right","Down","Left","Up"  
 
 Before setting up the code, use comments to see what are the id of each exit:
@@ -58,3 +76,14 @@ $Maze.new_exit(4,"D") # 2: "D" GOTO 4
 $Maze.new_exit(1,"L") # 3: "L" GOTO 1
 $Maze.new_exit(2,"U") # 4: "U" GOTO 2
 ```
+
+   
+
+[Go to the top of the page](#)|
+--------|
+
+   
+   
+   
+
+# Set up the map types
