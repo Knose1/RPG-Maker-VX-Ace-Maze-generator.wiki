@@ -87,3 +87,10 @@ $Maze.new_exit(2,"U") # 4: "U" GOTO 2
    
 
 # Set up the map types
+
+``````
+
+   
+
+[Go to the top of the page](#)|
+--------|
