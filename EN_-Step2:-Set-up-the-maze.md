@@ -183,6 +183,7 @@ $Maze.new_map_type("Type 3", 6, [exit_right,exit_left,exit_up,exit_down], false)
 :warning: For each exit, you must have only 1 map with only the exit :warning:
 
 For example:
+
 ![Map type with one exit](https://imgur.com/eIbNYco.png)
 
 If this map is founded twice, the second map won't be generated because the generator generate them at the end, using the 1st good piece it find.
