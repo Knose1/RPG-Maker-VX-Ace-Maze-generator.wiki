@@ -6,7 +6,7 @@ Summary:|
 --------|
 [Set up the variable](#set-up-the-variable)|
 [Set up the exits](#set-up-the-exits)|
-[Set up the map types (coming soon)](#set-up-the-map-types)|
+[Set up the map types](#set-up-the-map-types)|
 
    
    
@@ -88,9 +88,99 @@ $Maze.new_exit(2,"U") # 4: "U" GOTO 2
 
 # Set up the map types
 
-``````
+This is the informations about the 1st and the 2nd map types.
 
-   
+```ruby
+#   1: 
+#      name:"Type 1"
+#      map_id: 1
+#      exits: 1,3
+#      mazeEnd: true
+#   2: 
+#      name:"Type 2"
+#      map_id: 5
+#      exits: 2,4
+#      mazeEnd: false
+```
 
-[Go to the top of the page](#)|
---------|
+We are going to do the same with the type 3:  
+![Map type 3](http://imgur.com/t1JVfah.png)  
+
+```ruby
+# The map have four directions "R" / "D" / "L" / "U"
+# If you remind in "Set up the exits", those were and are the id:
+# -----------
+# Id: Alias
+# 1: "R"
+# 2: "D"
+# 3: "L"
+# 4: "U"
+# -----------
+
+# Also, we don't want to have an end on this map type
+# And finaly: we know that the map id (at the bottom right of rpg maker) is 6
+# So we've got this :
+# -----------
+#   3: 
+#      name:"Type 3"
+#      map_id: 6
+#      exits: 1,2,3,4
+#      mazeEnd: false
+# -----------
+```
+
+In the "Set up the exits", we had setup GOTO so for each exit (the word "enter" is more appropriate) we are going to setup the coordinates to teleport the player (the player is teleported from somewhere to the coordinates of the map)
+```ruby
+#Remember: 
+# 1: "R"
+# 2: "D"
+# 3: "L"
+# 4: "U"
+
+#Important: You must use the following syntax
+exit_right =  {
+                "id"=>1,
+                "x"=>15,
+                "y"=>9
+              }
+
+exit_down =   {
+                "id"=>2,
+                "x"=>8,
+                "y"=>15
+              }
+
+exit_left =   {
+                "id"=>3,
+                "x"=>1,
+                "y"=>9
+              }
+
+
+exit_up =     {
+                "id"=>4,
+                "x"=>8,
+                "y"=>1
+              }
+```
+
+Now we can setup the code for your map type.
+
+```ruby
+# In this example we consider that the type 1 and 2 has already been set
+#
+# -----------
+#   3: 
+#      name:"Type 3"
+#      map_id: 6
+#      exits: 1,2,3,4
+#      mazeEnd: false
+# -----------
+
+$Maze.new_map_type("Type 3", 6, [exit_right,exit_left,exit_up,exit_down], false)
+```
+
+:warning: For each exit, you must have only 1 map with only the exit :warning:
+For example:
+![Map type with one exit](https://imgur.com/eIbNYco.png)
+If this map is founded twice, the second map wront be generated because the generator generate them at the end, using the 1st good piece it find.
