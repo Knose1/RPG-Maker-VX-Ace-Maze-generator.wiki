@@ -13,7 +13,7 @@ Summary:|
    
 
 # Set up the variable
-The variable must be a global variable, it mean that the variable name must start with $ for example: "$Maze".  
+The variable must be a global variable, it means that the variable name must start with $ for example: "$Maze".  
 Then you declare your new maze variable like this:  
 ```ruby
 $Maze = Maze.new
@@ -41,7 +41,7 @@ Before setting up the code, use comments to see what are the id of each exit:
 # 4: "U"
 ```
 
-Then use the comment to see where the exit lead
+Then use the comment to see where the exit leads
 
 ```ruby
 # 1: "R" GOTO "L"
@@ -183,7 +183,7 @@ $Maze.new_map_type("Type 3", 6, [exit_right,exit_left,exit_up,exit_down], false)
 :warning: For each exit, you must have only 1 map with only the exit :warning:
 For example:
 ![Map type with one exit](https://imgur.com/eIbNYco.png)
-If this map is founded twice, the second map wront be generated because the generator generate them at the end, using the 1st good piece it find.
+If this map is founded twice, the second map won't be generated because the generator generate them at the end, using the 1st good piece it find.
 
    
 
