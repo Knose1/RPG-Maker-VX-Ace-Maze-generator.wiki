@@ -22,6 +22,6 @@ $Maze = content[:maze]
 
 Reminder: $Maze is the var that contains the maze datas in this example
 
-# Screen
+# Screenshot
 
 ![Rpg maker script save](https://i.imgur.com/vDhH3iI.png)
