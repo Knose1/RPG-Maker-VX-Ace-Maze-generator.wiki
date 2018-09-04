@@ -65,7 +65,7 @@ Ok now let's see the syntax:
 $YourMazeVariable.new_exit(goto,alias)
 ```
 
-Alias is another name for the exit (because the main name of the exit is his id)
+Alias is another name for the exit (because the main name of the exit is his id).  
 Using our comments and the syntax, we can now write this:
 ```ruby
 #$Maze is our variable
