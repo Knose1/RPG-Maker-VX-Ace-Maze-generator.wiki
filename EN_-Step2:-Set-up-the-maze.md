@@ -180,7 +180,7 @@ Now we can setup the code for your map type.
 $Maze.new_map_type("Type 3", 6, [exit_right,exit_left,exit_up,exit_down], false)
 ```
 
-:warning: For each exit, you must have only 1 map with only the exit :warning:
+:warning: For each exit, you must have only 1 map with only this exit :warning:
 
 For example:
 
