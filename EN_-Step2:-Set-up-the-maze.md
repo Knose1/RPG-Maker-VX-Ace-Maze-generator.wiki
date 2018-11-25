@@ -1,6 +1,3 @@
-Note: This example is also written in the code (approximately from line 407 to 534)
-
-
 ###  
 Summary:|
 --------|
