@@ -1,33 +1,33 @@
-###  
+###  
 Summary:|
 --------|
 [Set up the variable](#set-up-the-variable)|
 [Set up the exits](#set-up-the-exits)|
 [Set up the map types](#set-up-the-map-types)|
 
-   
-   
-   
+   
+   
+   
 
 # Set up the variable
-The variable must be a global variable, it means that the variable name must start with $ for example: "$Maze".  
+The variable must be global, it means that the variable name must start with $ for example: "$Maze".  
 Then you declare your new maze variable like this:  
 ```ruby
 $Maze = Maze.new
 ```  
 (in this example, we use a variable called $Maze)
 
-   
+   
 
 [Go to the top of the page](#)|
 --------|
 
-   
-   
-   
+   
+   
+   
 
 # Set up the exits
-We are going to work with 4 exits (but you can setup more exits): "Right","Down","Left","Up"  
+We are going to work with 4 exits (but you can set up more exits): "Right", "Down", "Left", "Up"  
 
 Before setting up the code, use comments to see what are the id of each exit:
 
@@ -74,18 +74,18 @@ $Maze.new_exit(1,"L") # 3: "L" GOTO 1
 $Maze.new_exit(2,"U") # 4: "U" GOTO 2
 ```
 
-   
+   
 
 [Go to the top of the page](#)|
 --------|
 
-   
-   
-   
+   
+   
+   
 
 # Set up the map types
 
-This is the informations about the 1st and the 2nd map types.
+Those are the information about the 1st and the 2nd map types.
 
 ```ruby
 #   1: 
@@ -126,7 +126,7 @@ We are going to do the same with the type 3:
 # -----------
 ```
 
-In the "Set up the exits", we had setup GOTO so for each exit (the word "enter" is more appropriate) we are going to setup the coordinates to teleport the player (the player is teleported from somewhere to the coordinates of the map)
+In the "Set up the exits", we had setup GOTO so for each exit (the word "enter" is more appropriate) we are going to set up the coordinates to teleport the player (the player is teleported from somewhere to the coordinates of the map)
 ```ruby
 #Remember: 
 # 1: "R"
@@ -161,7 +161,7 @@ exit_up =     {
               }
 ```
 
-Now we can setup the code for your map type.
+Now we can set up the code for your map type.
 
 ```ruby
 # In this example we consider that the type 1 and 2 has already been set
@@ -185,7 +185,7 @@ For example:
 
 If this map is founded twice, the second map won't be generated because the generator generate them at the end, using the 1st good piece it find.
 
-   
+   
 
 [Go to the top of the page](#)|
 --------|
