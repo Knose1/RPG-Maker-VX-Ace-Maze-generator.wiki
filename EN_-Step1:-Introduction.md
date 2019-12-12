@@ -4,4 +4,4 @@ For example: ![Maze example](https://imgur.com/CLqkRd6.png)
   
   
 Note 1: The Maze don't take care of the whole map overflow  
-Note 2: On the screen there are 3 maps and the events on the floor are used to teleport between maps.  
+Note 2: On the screen, there are 3 maps and the events on the floor are used to teleport between maps.  
