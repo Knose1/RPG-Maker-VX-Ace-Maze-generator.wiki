@@ -2,4 +2,4 @@
 
 This wiki will show you how to use the maze generator!
 
-For advanced users, you can test the maze generator [https://repl.it/@knose1/test-area-2](here)
+For advanced users, you can test the maze generator here: https://repl.it/@knose1/test-area-2
